@@ -1,0 +1,25 @@
+# CODEOWNERS
+# 所有路径的默认负责人；合并 PR 时自动请求评审。
+# 维护者名单与职责说明见 MAINTAINERS.md。
+
+# 默认负责人
+*                               @dxlinj
+
+# 核心负载生成器（C++ / Python 绑定）
+/loadgen2/                      @dxlinj
+
+# 模型参考实现
+/language/                      @dxlinj
+
+# 构建、依赖与打包
+/DEPS                           @dxlinj
+/loadgen2/CMakeLists.txt        @dxlinj
+/loadgen2/setup.py              @dxlinj
+/loadgen2/pyproject.toml        @dxlinj
+
+# 文档与项目治理
+/README.md                      @dxlinj
+/MAINTAINERS.md                 @dxlinj
+/CONTRIBUTING.md                @dxlinj
+/CHANGELOG.md                   @dxlinj
+/.github/                       @dxlinj
