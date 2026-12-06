@@ -35,7 +35,7 @@ LoadGen 2.0 由**软通动力集团AI创新研究院**创建，并由该院团�
 
 ## 4. 决策与评审机制
 
-1. 所有代码变更通过 Pull Request 提交，至少需要 **1 名 Maintainer 审核通过**后方可合并。
+1. 所有代码变更通过 Pull Request 提交并合并。维护团队仅 1 人期间暂不强制批准数，但须保留 PR 评审记录；维护者增补后恢复“至少 1 名 Maintainer 批准”。
 2. `main` 分支受保护，禁止直接推送，禁止强制推送。
 3. 重大架构调整、对外接口变更由 Lead Maintainer 发起 RFC Issue，公示不少于 5 个工作日。
 4. 维护者之间出现分歧时，由 Lead Maintainer 决策，并在 Issue 中记录理由。
