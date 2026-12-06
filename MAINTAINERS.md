@@ -19,13 +19,7 @@ LoadGen 2.0 由**软通动力集团AI创新研究院**创建，并由该院团�
 
 | 姓名 | GitHub 账号 | 邮箱 | 角色 | 负责范围 |
 |---|---|---|---|---|
-| `林大兴` | [@dxlinj](https://github.com/dxlinj) | dxlinj@isoftstone.com | Lead Maintaine） | 整体架构、`loadgen2/` 核心、版本发布、对外接口 |
-
-> **说明**
->
-> 1. 当前维护者为 1 人，第二、第三维护者增补后将按第 5 节流程登记，并同步更新 `CODEOWNERS`。
-> 2. 维护者真实姓名已登记于上表，用于与线下《维护主体及维护者证明材料》中的账号—社保信息对应。
-> 3. 维护者真实姓名、工号、劳动合同及社保缴纳记录属于个人敏感信息，不在公开仓库披露，按评审要求线下提供。
+| `林大兴` | [@dxlinj](https://github.com/dxlinj | dxlinj@isoftstone.com | Lead Maintaine） | 整体架构、`loadgen2/` 核心、版本发布、对外接口 |
 
 ## 3. 角色与职责
 
@@ -35,7 +29,7 @@ LoadGen 2.0 由**软通动力集团AI创新研究院**创建，并由该院团�
 
 ## 4. 决策与评审机制
 
-1. 所有代码变更通过 Pull Request 提交，至少需要 **1 名 Maintainer 审核通过**后方可合并。
+1. 所有代码变更通过 Pull Request 提交并合并。
 2. `main` 分支受保护，禁止直接推送，禁止强制推送。
 3. 重大架构调整、对外接口变更由 Lead Maintainer 发起 RFC Issue，公示不少于 5 个工作日。
 4. 维护者之间出现分歧时，由 Lead Maintainer 决策，并在 Issue 中记录理由。
