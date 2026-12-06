@@ -53,7 +53,7 @@ LoadGen 2.0 基于 MLPerf LoadGen 进行了深度重构，实现了从**静态�
 
 ## 组件概览
 
-项目下和 **GLM-5.1** 基准测试相关的三个核心组件的编译、安装与配置方法：
+项目下和 **GLM-5.1** 基准测试相关的两个核心组件的编译、安装与配置方法：
 
 1. [LoadGen2](#1-loadgen2) —  官方负载生成器
 2. [GLM-5.1 模型](#2-glm-51-模型压测参考实现) — 模型端 MLPerf 客户端
@@ -102,7 +102,7 @@ glm-5.1/
 ### 安装
 
 ```
-cd language/gml-5.1
+cd language/glm-5.1
 
 # 安装所有的包， 包括 loadgen 模块
 uv sync --all-extras
@@ -242,3 +242,23 @@ options:
   --plot-interval PLOT_INTERVAL
                         Time interval in seconds for input-token timeline plot (default 5.0)
 ```
+
+---
+
+## 维护者与治理
+
+LoadGen 2.0 由**软通动力集团AI创新研究院**创建并维护，托管于 GitHub 组织 [issair](https://github.com/issair)。
+
+| 项目 | 内容 |
+|---|---|
+| 维护主体 | 软通动力集团AI创新研究院 |
+| 维护者 | 林大兴（[@dxlinj](https://github.com/dxlinj)，dxlinj@isoftstone.com） |
+| 贡献指南 | 见 [CONTRIBUTING.md](CONTRIBUTING.md) |
+| 变更记录 | 见 [CHANGELOG.md](CHANGELOG.md) |
+| 许可证 | [Apache-2.0](LICENSE) |
+
+Copyright © 2026 软通动力集团AI创新研究院。详见 [NOTICE](NOTICE)。
+
+- 维护者名单与职责：`MAINTAINERS.md`
+- 代码评审负责人：`.github/CODEOWNERS`
+- 问题反馈：GitHub Issues；安全问题请邮件联系维护者。
